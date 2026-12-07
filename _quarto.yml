@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Research Notebook"
+  site-url: https://yusan.me/research-notebook/
   navbar:
     left:
       - href: index.qmd
@@ -12,6 +13,9 @@ website:
         text: Notebook
       - href: about.qmd
         text: About
+    right:
+      - href: https://yusan.me/
+        text: Portfolio
   page-footer: "© Yusan Wong · Built with Quarto"
 
 bibliography: references.bib

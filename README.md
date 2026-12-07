@@ -15,4 +15,4 @@ Create `notebooks/YYYY-MM-DD-title.qmd`, commit, and push to `main` — the site
 Export your Zotero library with Better BibTeX to `references.bib` (enable "Keep updated") and cite with `[@key]`.
 
 ## Custom domain
-Settings → Pages → Custom domain, then add a CNAME DNS record pointing to `<user>.github.io`.
+Published at https://yusan.me/research-notebook/ via the custom domain set on the `Life-dev1.github.io` user site.
